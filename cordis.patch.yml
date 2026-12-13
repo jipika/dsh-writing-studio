@@ -1,0 +1,12 @@
+# dsh-writing-studio bundle layer.
+#
+# Host entry: 写作工作区文件扫描/读写、fs.watch 与 AI 写入监听、
+# 双向同步队列与 systemPrompt.context 静默注入、认证 RPC 通道。
+# Client half: package.json dsh.client 自动加载，向会话右上角 utilities
+# 注入写作模式条件按钮，并注册官方右侧栏「写作工作台」Tab。
+#
+# 回滚：从 desktop profile 的 package.json 删除 dsh-writing-studio 依赖与
+# dsh.profile.bundles 对应项，重启应用。
+- insert:
+    - id: dsh-writing-studio
+      name: dsh-writing-studio

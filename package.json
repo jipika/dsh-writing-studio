@@ -1,0 +1,50 @@
+{
+  "name": "dsh-writing-studio",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "写作模式专属右侧工作台：查看与直接编辑正文/大纲/资料，与 AI 双向静默同步。",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "writing",
+    "novel",
+    "sidebar-right"
+  ],
+  "license": "MIT",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "workspace.js",
+    "diff.js",
+    "sync-store.js",
+    "rpc.js",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "3.18.5"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "external": []
+    }
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  }
+}
