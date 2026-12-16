@@ -26,7 +26,8 @@
     "diff.js",
     "sync-store.js",
     "rpc.js",
-    "README.md"
+    "README.md",
+    "LICENSE"
   ],
   "engines": {
     "dsh": ">=0.2.0"
@@ -46,5 +47,10 @@
   },
   "scripts": {
     "test": "node --test tests/*.test.mjs"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jipika/dsh-writing-studio.git"
+  },
+  "homepage": "https://github.com/jipika/dsh-writing-studio#readme"
 }
